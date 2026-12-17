@@ -4,7 +4,7 @@
 
 int main() {
 
-   int x = 30, y = 5;
+   int x = 30, y = 15;
 
 
 
