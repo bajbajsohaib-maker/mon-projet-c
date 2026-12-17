@@ -17,6 +17,6 @@ int main() {
     } else {
         printf("Division : Division par zero impossible\n");
     }
-
+printf("Puissance : %d ^ %d = %d\n", x, y, puissance(x, y));
     return 0;
 }
