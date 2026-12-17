@@ -3,7 +3,11 @@
 #include "operations.h"
 
 int main() {
+
    int x = 30, y = 5;
+
+    int x = 20, y = 5;
+
 
     printf("=== Calculatrice basique ===\n\n");
     printf("Valeurs initiales : x = %d, y = %d\n\n", x, y);
