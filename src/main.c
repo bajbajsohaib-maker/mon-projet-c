@@ -19,7 +19,7 @@ int main() {
     if (y != 0) {
         printf("Division : %d / %d = %.2f\n", x, y, division(x, y));
     } else {
-        printf("Division : Division par zero impossible\n");
+       printf("Erreur : division par zero impossible\n");
     }
 printf("Puissance : %d ^ %d = %d\n", x, y, puissance(x, y));
     return 0;
